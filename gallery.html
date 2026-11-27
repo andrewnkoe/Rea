@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesotho</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark site-nav sticky-top">
+    <div class="container">
+      <a class="navbar-brand brand-name" href="index.html">Tour Lesotho</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon">
+          
+        </span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="services.html">Services</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active" href="gallery.html">Gallery</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact and Booking</a>
+          </li>
+
+          <li class="nav-item ms-lg-3">
+            <button class="btn btn-outline-light btn-sm" id="themeToggle" type="button">Dark mode</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+  </nav>
+  <header class="page-banner gallery-banner" style="background-image: url('water.jpg');">
+    <div class="container">
+      <span class="eyebrow">A little window into Lesotho</span>
+      <h1>Photo gallery</h1>
+      <p>Explore the landscapes and experiences that make a visit memorable.</p>
+    </div>
+
+  </header>
+
+  <main>
+    <section class="section-space">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Tap a photo to preview</span>
+          <h2>Scenes to remember</h2>
+          <p>Choose any image to open a larger preview. Use the previous and next buttons to browse.</p>
+        </div>
+    <div class="row g-3 gallery-grid" id="galleryGrid">
+      <div class="col-6 col-md-4">
+        <button class="gallery-tile" data-index="0" aria-label="Preview mountain peaks">
+          <img src="mountain.jpg" alt=>
+          <span>Mountain views</span>
+        </button>
+      </div>
+      <div class="col-6 col-md-4">
+        <button class="gallery-tile" data-index="1" aria-label="Preview green valley">
+        <img src="valley.jpg" alt="Green valley">
+        <span>Green valleys</span>
+      </button>
+    </div>
+      <div class="col-6 col-md-4">
+        <button class="gallery-tile" data-index="2" aria-label="Preview lake and mountains">
+        <img src="water.jpg" alt="Lake and mountains">
+        <span>Water and mountains</span>
+      </button>
+    </div>
+      <div class="col-6 col-md-4">
+        <button class="gallery-tile" data-index="3" aria-label="Preview snowy mountain">
+        <img src="sky.webp" alt="Mountain under the sky">
+        <span>highland skies</span>
+      </button>
+    </div>
+      <div class="col-6 col-md-4">
+        <button class="gallery-tile" data-index="4" aria-label="Preview waterfall">
+        <img src="fall.webp" alt="waterfall in nature">
+        <span>waterfall country</span>
+      </button>
+    </div>
+      
+      </button>
+      </div>
+    </div>
+    <div class="text-center mt-5"><a href="contact.html" class="btn btn-dark-green">Plan a visit</a>
+    </div>
+  </div>
+</section>
+</main>
+  <div class="modal fade" id="galleryModal" tabindex="-1" aria-labelledby="galleryModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content gallery-modal-content">
+    <div class="modal-header">
+      <h2 class="modal-title fs-5" id="galleryModalLabel">Gallery preview</h2>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close">
+    
+  </button>
+</div>
+
+<div class="modal-body text-center">
+  <img id="previewImage" class="preview-image" src="" alt="Selected gallery image">
+    <p id="previewCaption" class="mt-3 mb-0">
+      
+    </p>
+  </div>
+
+  <div class="modal-footer justify-content-between">
+    <button type="button" class="btn btn-outline-light" id="previousImage">Previous</button>
+    <span id="imageCounter">Image 1 of 6</span>
+    <button type="button" class="btn btn-outline-light" id="nextImage">Next</button>
+  </div>
+</div>
+</div>
+</div>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Tour Lesotho</p>
+      <p>Explore respectfully. Support local communities. Leave nature as you found it.</p>
+   
+  </div>
+</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    
+  </script>
+
+  <script src="script.js">
+    
+  </script>
+</body>
+</html>
